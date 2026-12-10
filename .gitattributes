@@ -1,0 +1,7 @@
+* text=auto eol=lf
+
+# The frozen manifest covers the original bytes and text line endings.
+amd-native-final/** -text -eol
+
+# Keep the blank context lines required by the unified diff.
+amd-embedded/loaders.patch whitespace=-blank-at-eol
